@@ -1,4 +1,5 @@
 // import logo from './logo.svg';
+import ProjectsHome from './ProjectsHome';
 // import Firstfile from './UseContext-Hook/Firstfile';
 // import './App.css';
 // import Firstfile from './Firstfile'
@@ -54,8 +55,8 @@
 // import UserProvider from "./UseContext-Hook/UserContext";
 // import Login from "./UseContext-Hook/Login";
 // import Profile from "./UseContext-Hook/Profile";
-import CRUDuseContext from "./UseContext-Hook/CRUDuseContext"
-import CreateRead from "./UseContext-Hook/CreateRead"
+// import CRUDuseContext from "./UseContext-Hook/CRUDuseContext"
+// import CreateRead from "./UseContext-Hook/CreateRead"
 // import DeleteUpdate from "./UseContext-Hook/DeleteUpdate"
 // import ButtonUI from "./REDUX/ButtonUI"
 // import OddEven from "./REDUX/OddEven"
@@ -72,6 +73,7 @@ import CreateRead from "./UseContext-Hook/CreateRead"
 function App() {
   return (
     <div className="App">
+          <ProjectsHome />
       {/* <h5>Students-Results</h5>
             {students.map((students) => (
                 <p>Rollno: {students.rollno}</p>
@@ -190,10 +192,10 @@ function App() {
               <Login />
               <Profile />
             </UserProvider> */}
-            <CRUDuseContext>   
-              <CreateRead />
+            {/* <CRUDuseContext>    */}
+              {/* <CreateRead /> */}
               {/* <DeleteUpdate /> */}
-            </CRUDuseContext>
+            {/* </CRUDuseContext> */}
             {/* <ButtonUI></ButtonUI> */}
             {/* <OddEven></OddEven> */}
             {/* <LikeDislike></LikeDislike> */}
