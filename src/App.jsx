@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+// import logo from './logo.svg';
 // import Firstfile from './UseContext-Hook/Firstfile';
 // import './App.css';
 // import Firstfile from './Firstfile'
@@ -54,8 +54,8 @@ import logo from './logo.svg';
 // import UserProvider from "./UseContext-Hook/UserContext";
 // import Login from "./UseContext-Hook/Login";
 // import Profile from "./UseContext-Hook/Profile";
-// import CRUDuseContext from "./UseContext-Hook/CRUDuseContext"
-// import CreateRead from "./UseContext-Hook/CreateRead"
+import CRUDuseContext from "./UseContext-Hook/CRUDuseContext"
+import CreateRead from "./UseContext-Hook/CreateRead"
 // import DeleteUpdate from "./UseContext-Hook/DeleteUpdate"
 // import ButtonUI from "./REDUX/ButtonUI"
 // import OddEven from "./REDUX/OddEven"
@@ -66,8 +66,8 @@ import logo from './logo.svg';
 // import UseRefEX from "./Hook-useMemo-useRef-useCallback/UseRefEX"
 // import UseCallback from "./Hook-useMemo-useRef-useCallback/UseCallback"
 // import RickMortyApiCalling from "./Rick&Morty--API Calling/RickMortyApiCalling"
-import CategoryWiseSorting from "./Project-Category-wise-sorting/CategoryWiseSorting" 
-import AllData from "./Project-Category-wise-sorting/AllData"
+// import CategoryWiseSorting from "./Project-Category-wise-sorting/CategoryWiseSorting" 
+// import AllData from "./Project-Category-wise-sorting/AllData"
 
 function App() {
   return (
@@ -148,7 +148,7 @@ function App() {
           /> */}
           {/* <Oddeven></Oddeven> */}
           {/* <Buttonclick></Buttonclick> */}
-          {/* <Studentresult> </Studentresult> */}
+          {/* <Studentresult></Studentresult> */}
           {/* <CreateRead></CreateRead> */}
           {/* <UpdateDelete></UpdateDelete> */}
           {/* <UseFormik></UseFormik> */}
@@ -190,10 +190,10 @@ function App() {
               <Login />
               <Profile />
             </UserProvider> */}
-            {/* <CRUDuseContext>   
+            <CRUDuseContext>   
               <CreateRead />
-              <DeleteUpdate />
-            </CRUDuseContext>  */}
+              {/* <DeleteUpdate /> */}
+            </CRUDuseContext>
             {/* <ButtonUI></ButtonUI> */}
             {/* <OddEven></OddEven> */}
             {/* <LikeDislike></LikeDislike> */}
@@ -203,9 +203,9 @@ function App() {
             {/* <UseRefEX></UseRefEX> */}
             {/* <UseCallback></UseCallback> */}
             {/* <RickMortyApiCalling></RickMortyApiCalling> */}
-            <CategoryWiseSorting>
+            {/* <CategoryWiseSorting>
               <AllData></AllData>
-            </CategoryWiseSorting>
+            </CategoryWiseSorting> */}
     </div>
   );
 }

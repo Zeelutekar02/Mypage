@@ -6,10 +6,10 @@ const LocalStorage3 = () => {
     const disk = "This is Task"
 
     localStorage.setItem('data', local)
-    // localStorage.setItem('data', disk)
+    localStorage.setItem('data', disk)
   return (
     <div>
-        
+        {/* <h1>{disk}</h1> */}
     </div>
   )
 }

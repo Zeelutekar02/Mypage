@@ -7,7 +7,7 @@ const LocalStorage1 = () => {
   localStorage.setItem('data', data)
   return (
     <div>
-      
+      <h1>{data}</h1>
     </div>
   )
 }

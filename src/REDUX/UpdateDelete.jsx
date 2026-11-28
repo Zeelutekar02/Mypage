@@ -9,11 +9,11 @@ const UpdateDelete = () => {
     const student = useSelector((state) =>state.counter.student);
     const dis = useDispatch();
 
-    const [editIndex, setEditIndex] = useState(null)
+     const [editIndex, setEditIndex] = useState(null)
 
-    const formik = useFormik({
+      const formik = useFormik({
         initialValues :{
-          name:"",
+          name:"",  
           surname:"",
           age:"",
           dob:"",

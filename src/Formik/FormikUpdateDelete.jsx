@@ -12,7 +12,7 @@ const FormikUpdateDelete = () =>{
     const [list, setList] = useState([])
     const [editId, setEditId] = useState(null)
     const handleSubmit =(values, {resetForm}) =>{
-        SetList([...list, values])
+        setList([...list, values])
         resetForm()
     }
 

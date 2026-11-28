@@ -68,7 +68,7 @@ const PostmanApi = () => {
                 <thead style={{border:'1px solid'}}>
                     <tr >
                         <th style={{border:'1px solid'}}>TITLE</th>
-                        <th>BODY</th>
+                        <th style={{border:'1px solid'}}>BODY</th>
                     </tr>
                 </thead>
                 <tbody> 

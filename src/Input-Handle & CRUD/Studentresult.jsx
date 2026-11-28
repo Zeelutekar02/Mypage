@@ -43,7 +43,7 @@ const Studentresult = () => {
             All ="FAIL";
         }
 
-    const obj = { name, maths, science, english, gujarati, socialscience, hindi, computer, total, result: All};
+      const obj = { name, maths, science, english, gujarati, socialscience, hindi, computer, total, result: All};
 
         if(editId != null)
         {
@@ -73,30 +73,18 @@ const Studentresult = () => {
         setList(copyData)
 
     }
-      const updateData = (item , index) => {
-        setName(item.name)   
-        setMaths(item.maths)
-        setScience(item.science)
-        setEnglish(item.english)
-        setGujarati(item.gujarati)
-        setSocialscience(item.socialscience)
-        setHindi(item.hindi)
-        setComputer(item.computer)
+      const updateData = (i , index) => {
+        setName(i.name)   
+        setMaths(i.maths)
+        setScience(i.science)
+        setEnglish(i.english)
+        setGujarati(i.gujarati)
+        setSocialscience(i.socialscience)
+        setHindi(i.hindi)
+        setComputer(i.computer)
         
         setEditId(index)
     }
-
-            // setList([...list, obj]);
-
-            // setName("");
-            // setMaths("");
-            // setScience("");
-            // setEnglish("");
-            // setGujarati("");
-            // setSocialscience("");
-            // setHindi("");
-            // setComputer("");
-  
 
   return (
     <>
@@ -204,10 +192,10 @@ const Studentresult = () => {
                 <td style={{border:"1px solid black"}}>{i.total}</td>
                 <td style={{border:"1px solid black"}}>{i.result }</td>
                 <td style={{border:"1px solid black"}}>
-                    <button onClick={() => updateData(index)}>UPDATE</button>
+                    <button onClick={() => updateData(i, index)}>UPDATE</button>
                 </td>
                 <td style={{border:"1px solid black"}}>
-                    <button onClick={() => deleteData(i, index)}>DELETE</button>
+                    <button onClick={() => deleteData(index)}>DELETE</button>
                 </td>
               </tr>
             ))}
